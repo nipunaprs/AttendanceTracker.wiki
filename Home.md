@@ -1,4 +1,4 @@
-Welcome to the AttendanceTracker wiki!
+Developed in 2018 for final year project in Highschool.
 Screenshots:
 
 Main screen:
